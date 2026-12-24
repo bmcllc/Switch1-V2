@@ -1,0 +1,4 @@
+# *.dts and *.dtb derive from L4T (GPL-2.0) and can be rebuilt with the recipe in the README; telas/ may hold keys and serial numbers
+/*.dts
+/*.dtb
+/telas/
